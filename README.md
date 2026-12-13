@@ -332,11 +332,14 @@ SportSquad is a location-based sports partner finder application being developed
 
 ---
 
-# 🐍 CONTRIBUTION SNAKE
+### 📈 GitHub Contribution Activity
 
 <div align="center">
-<img width="100%" src="https://raw.githubusercontent.com/shrutilakhe23/shrutilakhe23/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake Animation"/>
+
+<img width="100%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=shrutilakhe23&bg_color=0D1117&color=00E5FF&line=8B5CF6&point=FFFFFF&area=true&hide_border=true" alt="GitHub Activity Graph"/>
+
 </div>
+
 
 ---
 
