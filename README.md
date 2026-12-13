@@ -60,9 +60,7 @@ Hi! I'm **Shruti Lakhe**, an aspiring Software Developer interested in Java and 
   </p>
 
 ### 🛠️ Tools & Platforms        
-   <p align="center">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,idea,eclipse&theme=dark" alt="Git, GitHub, VS Code, Postman, IntelliJ IDEA and Eclipse"/>
-  </p>
+   <p align="center"> <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,idea,eclipse&theme=dark" alt="Git, GitHub, VS Code, Postman, IntelliJ IDEA and Eclipse"/> </p>
 
 ---
 
