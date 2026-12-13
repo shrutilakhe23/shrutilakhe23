@@ -369,12 +369,10 @@ alt="GitHub Contribution Streak"/>
           | Problem Solving | DSA, LeetCode |
           | Application Security | Authentication |Authorization |
 
----
-
+--
                 # 🌐 LET'S CONNECT & BUILD SOMETHING AMAZING
 
 <div align="center">
-
       <h2>✨ Have an idea, opportunity, or collaboration in mind? ✨</h2>
 
 <p>
