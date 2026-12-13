@@ -1,8 +1,9 @@
-
 <!-- =========================================================
-     SHRUTI LAKHE | NEON DEVELOPER UNIVERSE
-     GitHub: shrutilakhe23
-     LeetCode: lakheshruti013
+     SHRUTI LAKHE 
+     
+          Full Stack Developer| Java Developer | Backend Developer |SQL Developer
+                         GitHub: shrutilakhe23
+                         LeetCode: lakheshruti013
 ========================================================== -->
 
 <div align="center">
@@ -14,15 +15,13 @@
 <br/>
 
 <a href="https://github.com/shrutilakhe23">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
 </a>
-
 <a href="https://leetcode.com/u/lakheshruti013/">
-<img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
+<img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/>
 </a>
-
 <a href="https://www.linkedin.com/in/shrutilakhe/">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
 </a>
 
 <h3>✨ Exploring the universe of code, one problem and one project at a time. ✨</h3>
@@ -33,86 +32,245 @@
 
 # 👩‍🚀 ABOUT THE EXPLORER
 
-Hi! I'm **Shruti Lakhe**, an aspiring Software Developer passionate about building applications, exploring technologies, and solving programming challenges.
+Hi! I'm **Shruti Lakhe**, an aspiring Software Developer interested in Java and full-stack development. I enjoy building practical applications, learning new technologies, and strengthening my problem-solving skills.
 
 - 💻 Interested in Java and Full-Stack Development.
 - 🚀 Building practical software applications.
-- 🌱 Learning Spring Boot and Backend Development.
+- 🌱 Learning Spring Boot and backend development.
 - 🧠 Practising Data Structures and Algorithms.
 - 🎯 Focused on continuous learning and problem-solving.
-- 🔭 Exploring new technologies and development practices.
 
 ---
 
-# 🪐 TECHNOLOGY GALAXY
+# 🪐 TECH STACK
 
 ### 💻 Programming Languages
-
 <p>
-<img src="https://skillicons.dev/icons?i=java,js,html,css" alt="Programming Languages"/>
+<img src="https://skillicons.dev/icons?i=java,js,html,css" alt="Java, JavaScript, HTML and CSS"/>
 </p>
 
 ### ⚙️ Frameworks & Development
-
 <p>
-<img src="https://skillicons.dev/icons?i=react,nodejs,express,spring,tailwind" alt="Frameworks"/>
+<img src="https://skillicons.dev/icons?i=react,nodejs,express,spring,tailwind" alt="React, Node.js, Express, Spring and Tailwind"/>
 </p>
 
 ### 🗄️ Databases
-
 <p>
-<img src="https://skillicons.dev/icons?i=mongodb,mysql" alt="Databases"/>
+<img src="https://skillicons.dev/icons?i=mongodb,mysql" alt="MongoDB and MySQL"/>
 </p>
 
 ### 🛠️ Tools & Platforms
-
 <p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,postman" alt="Developer Tools"/>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman, intellij idea, eclipse" alt="Git, GitHub, VS Code, Intellij Idea, Eclipse and Postman"/>
 </p>
 
 ---
 
 # 🚀 PROJECT CONSTELLATION
 
-### 🌌 01. Personal Portfolio                                                                              Completed
+A selection of projects demonstrating my learning and hands-on development across frontend, full-stack, and Java-based application development.
 
-<badge-placeholder></badge-placeholder>
+## 🌌 01. Developer Space – Personal Portfolio
 
-A personal developer portfolio designed to showcase my technical skills, projects, professional profile, and software development journey through a modern and interactive interface.
+**Status:** Completed · **Category:** Frontend Web Development
 
-**Technologies:** HTML5 | CSS3 | JavaScript
+### Overview
+A personal portfolio website created to present my professional profile, technical skills, projects, and software development journey. It gives recruiters and fellow developers a central place to explore my work and contact me.
 
-<!-- Add verified portfolio repository URL here -->
+### Key Features
+- Personal introduction and profile.
+- Technical skills and project showcase.
+- Responsive navigation and page layouts.
+- Contact section with GitHub, LinkedIn, and coding-profile links.
+- Interactive UI elements and visual styling.
+
+### Technology Stack
+- **HTML5:** Semantic page structure and content.
+- **CSS3:** Layout, styling, responsive design, and visual effects.
+- **JavaScript:** DOM manipulation and interactive behaviour.
+
+
+### Development Tools
+- Visual Studio Code
+- Browser Developer Tools
+- Git and GitHub
+
+**Repository:** Add the verified portfolio repository URL when available.
 
 ---
 
-### 🚀 02. Nexora – Job Portal                                                                             Completed
+## 🚀 02. Nexora – AI-Powered Job Portal
 
-A MERN-stack web-based job portal designed to streamline recruitment by connecting job seekers and employers through a centralized platform.
+**Status:** Completed · **Category:** Full-Stack Web Development
 
-**Technologies:** React.js | Vite | JavaScript | Node.js | Express.js | MongoDB | Mongoose | REST APIs | JWT
+### Overview
+Nexora is a full-stack job portal designed to connect job seekers and employers through a centralized recruitment platform. It brings job discovery and application workflows together, with AI-assisted career capabilities included where implemented in the application.
+
+### Key Features
+- Job discovery and listings.
+- Job seeker and employer workflows.
+- User authentication and authorization.
+- Job application management and tracking.
+- Resume analysis and skill-matching capabilities, where implemented.
+- Role-based access management.
+- AI-assisted career support capabilities, where implemented.
+
+### Technology Stack
+
+**Frontend**
+- **React.js:** Component-based user interface.
+- **Vite:** Frontend development server and production build tool.
+- **JavaScript:** Application logic and user interactions.
+- **HTML5 & CSS3:** Page structure, styling, and responsive layouts.
+
+**Backend**
+- **Node.js:** Server-side JavaScript runtime.
+- **Express.js:** Backend framework for routing and HTTP APIs.
+- **REST APIs:** Communication between frontend and backend.
+- **JWT:** Token-based authentication, if enabled in the implementation.
+- **bcryptjs:** Password hashing, if enabled in the implementation.
+
+**Database**
+- **MongoDB:** NoSQL document database.
+- **Mongoose:** Schema modelling and database operations.
+
+**Data Models**
+- User and profile information.
+- Job listings and requirements.
+- Job applications.
+- Additional models as implemented in the repository.
+
+### Development Tools
+- Visual Studio Code
+- Node.js and npm
+- MongoDB Compass
+- Postman
+- Git and GitHub
+
+**Architecture:** MERN Stack — MongoDB, Express.js, React.js, and Node.js.
 
 <a href="https://github.com/shrutilakhe23/Nexora-AI-Job-Portal">
-<img src="https://img.shields.io/badge/EXPLORE%20PROJECT-8B5CF6?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/VIEW%20PROJECT%20ON%20GITHUB-8B5CF6?style=for-the-badge&logo=github&logoColor=white" alt="View Nexora on GitHub"/>
 </a>
 
 ---
 
-### 🌱 03. Women Empowerment & Harassment                                                                    Completed
+## 🌱 03. Women Empowerment & Harassment Awareness Website
 
-A web development project built using HTML, CSS, and JavaScript.
+**Status:** Completed · **Category:** Frontend Web Development
 
-**Technologies:** HTML5 | CSS3 | JavaScript
+### Overview
+A web development project focused on presenting information and awareness related to women's empowerment and harassment through an accessible website. The project demonstrates frontend development through structured content, styling, and interactive page elements.
 
-<!-- Add verified Women Empowerment project repository URL here -->
+### Key Features
+- Organized informational content.
+- User-friendly navigation.
+- Structured web pages.
+- Responsive page layouts.
+- Interactive elements using JavaScript.
+- Awareness-focused content presentation.
+
+### Technology Stack
+- **HTML5:** Website structure and semantic content.
+- **CSS3:** Styling, layouts, and responsive presentation.
+- **JavaScript:** Client-side interactions and DOM manipulation.
+
+### Database & Backend
+- **Backend:** No backend technology confirmed.
+- **Database:** Not required for a static informational website.
+
+### Development Tools
+- Visual Studio Code
+- Browser Developer Tools
+- Git and GitHub
+
+**Repository:** Add the verified project repository URL when available.
 
 ---
 
-### 🏆 04. SportSquad – Sports Application                                                                   In Progress
+## 🏆 04. SportSquad – Location-Based Sports Partner Finder
 
-An ongoing sports-oriented application focused on practical software development and application functionality.
+**Status:** In Progress · **Category:** Java Full-Stack Development
 
-<!-- Add verified SportSquad repository URL here -->
+### Overview
+SportSquad is a location-based sports partner finder application being developed to help people connect with others who share similar sporting interests. The planned matching experience considers preferred sports, geographical location, skill level, and availability.
+
+### Planned Application Features
+- User registration, login, and profile management.
+- Sports profiles with preferences and skill levels.
+- Player discovery using sports and location filters.
+- Compatibility scoring based on shared interests, distance, skill level, and availability.
+- Match request management.
+- Group sports session organization.
+- Sports venue and turf discovery.
+- Venue booking and time-slot management.
+- Notifications, booking confirmations, and reviews.
+
+### Technology Stack
+
+**Backend**
+- **Java 21:** Core application programming language.
+- **Spring Boot:** Backend application framework.
+- **Spring Core:** Inversion of Control (IoC) and Dependency Injection.
+- **Spring MVC:** Web request handling and MVC architecture.
+- **Spring Data JPA:** Database access and persistence.
+- **Hibernate ORM:** Object-relational mapping.
+- **Spring Security:** Authentication and authorization.
+- **BCrypt:** Password hashing.
+- **REST APIs:** Structured communication between application components.
+
+**Frontend**
+- **JSP:** Server-side page rendering.
+- **JSTL:** JSP tag library.
+- **HTML5 & CSS3:** Page structure and styling.
+- **JavaScript:** Client-side interactions.
+- **Bootstrap 5:** Responsive UI components.
+- **AJAX / Fetch API:** Asynchronous requests.
+
+**Database**
+- **MySQL:** Relational database for application records.
+
+**Planned Data Model Areas**
+- Users and authentication.
+- Sports profiles and sports preferences.
+- Match requests and request statuses.
+- Group sports sessions.
+- Sports venues and bookings.
+- Payment records.
+- Notifications and reviews.
+
+**External Integrations — planned or subject to implementation**
+- **OpenStreetMap:** Map data.
+- **Leaflet.js:** Interactive maps.
+- **Nominatim:** Geocoding and location search.
+- **Overpass API:** Nearby map features.
+- **OpenWeatherMap API:** Weather information.
+- **Brevo Email API:** Email notifications.
+- **Razorpay:** Payment gateway.
+
+### Development Tools
+- Spring Tool Suite (STS)
+- Java 21 JDK
+- Maven
+- MySQL Server and MySQL Workbench
+- Postman
+- Apache Tomcat
+- Git and GitHub
+
+**Architecture:** Layered Spring application — Controller, Service, Repository, and Entity — with MySQL persistence.
+
+**Repository:** Add the verified SportSquad repository URL when available.
+
+---
+
+## 🧰 PROJECT TECHNOLOGY OVERVIEW
+
+| Project | Frontend | Backend | Database | Framework | Deployment
+|---|---|---|---|
+| Developer Space | HTML, CSS, JavaScript | Not required | Not required |
+| Nexora | React, Vite, JavaScript | Node.js, Express.js | MongoDB |
+| Women Empowerment | HTML, CSS, JavaScript | Not confirmed | Not required |
+| SportSquad | JSP, HTML, CSS, JavaScript | Java, Spring Boot | MySQL |
 
 ---
 
@@ -137,25 +295,19 @@ An ongoing sports-oriented application focused on practical software development
 ### 🔥 GitHub Contribution Streak
 
 <div align="center">
-
 <img width="80%" src="https://streak-stats.demolab.com?user=shrutilakhe23&theme=tokyonight&hide_border=true&background=0D1117&ring=8B5CF6&fire=00E5FF&currStreakLabel=00E5FF" alt="GitHub Streak"/>
-
 </div>
 
 ### 📈 GitHub Contribution Activity
 
 <div align="center">
-
 <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=shrutilakhe23&bg_color=0D1117&color=00E5FF&line=8B5CF6&point=FFFFFF&area=true&hide_border=true" alt="GitHub Activity Graph"/>
-
 </div>
 
 <div align="center">
-
 <a href="https://github.com/shrutilakhe23">
-<img src="https://img.shields.io/badge/EXPLORE%20MY%20GITHUB-181717?style=for-the-badge&logo=github"/>
+<img src="https://img.shields.io/badge/EXPLORE%20MY%20GITHUB-181717?style=for-the-badge&logo=github" alt="Explore my GitHub"/>
 </a>
-
 </div>
 
 ---
@@ -173,7 +325,7 @@ An ongoing sports-oriented application focused on practical software development
 <br/>
 
 <a href="https://leetcode.com/u/lakheshruti013/">
-<img src="https://img.shields.io/badge/VISIT%20MY%20LEETCODE%20PROFILE-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
+<img src="https://img.shields.io/badge/VISIT%20MY%20LEETCODE%20PROFILE-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="Visit my LeetCode profile"/>
 </a>
 
 </div>
@@ -183,9 +335,7 @@ An ongoing sports-oriented application focused on practical software development
 # 🐍 CONTRIBUTION SNAKE
 
 <div align="center">
-
 <img width="100%" src="https://raw.githubusercontent.com/shrutilakhe23/shrutilakhe23/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake Animation"/>
-
 </div>
 
 ---
@@ -219,33 +369,25 @@ Feel free to reach out!
 <br/>
 
 <a href="https://github.com/shrutilakhe23">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
 </a>
-
 <a href="https://www.linkedin.com/in/shrutilakhe/">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
 </a>
-
 <a href="https://leetcode.com/u/lakheshruti013/">
-<img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
+<img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/>
 </a>
 
 <br/><br/>
 
 <h3>👩‍💻 Shruti Lakhe</h3>
-
 <p>Software Developer | Java | Full-Stack Development</p>
-
 <p><i>Code. Learn. Build. Repeat.</i></p>
 
 <br/>
-
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:6A11CB,100:2575FC&height=3&section=footer&width=1000"/>
-
 <br/>
-
 <p>© 2026 Shruti Lakhe · Built with passion and code.</p>
-
 <h3>✨ KEEP EXPLORING. KEEP BUILDING. ✨</h3>
 
 </div>
