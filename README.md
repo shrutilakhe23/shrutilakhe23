@@ -366,8 +366,7 @@ alt="GitHub Contribution Streak"/>
           | Problem Solving | DSA, LeetCode |
           | Application Security | Authentication |Authorization |
 
---
-                # 🌐 LET'S CONNECT & BUILD SOMETHING AMAZING
+ # 🌐 LET'S CONNECT & BUILD SOMETHING AMAZING
 
 <div align="center">
       <h2>✨ Have an idea, opportunity, or collaboration in mind? ✨</h2>
@@ -400,7 +399,7 @@ Feel free to reach out!
   <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
 </a>
 
-<a href="tel:+91 7028093832">
+<a href="contact:+91 7028093832">
   <img src="https://img.shields.io/badge/Contact-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="Contact"/>
 </a>
 
