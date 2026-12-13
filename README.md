@@ -72,27 +72,23 @@ Hi! I'm **Shruti Lakhe**, an aspiring Software Developer passionate about buildi
 
 ---
 
-# 🚀 PROJECT CONSTELLATION
+# 🚀 PROJECT CONSTELLATION                              
 
-### 🌌 01. Developer Space – Personal Portfolio
+### 🌌 01. Developer Space – Personal Portfolio                                                                                         **Status:** Completed
 
 A personal developer portfolio designed to showcase my technical skills, projects, professional profile, and software development journey through a modern and interactive interface.
 
 **Technologies:** HTML5 | CSS3 | JavaScript
 
-**Status:** Completed
-
 <!-- Add verified portfolio repository URL here -->
 
 ---
 
-### 🚀 02. Nexora – Job Portal
+### 🚀 02. Nexora – Job Portal                                                                                                          **Status:** Completed
 
 A MERN-stack web-based job portal designed to streamline recruitment by connecting job seekers and employers through a centralized platform.
 
 **Technologies:** React.js | Vite | JavaScript | Node.js | Express.js | MongoDB | Mongoose | REST APIs | JWT
-
-**Status:** Completed
 
 <a href="https://github.com/shrutilakhe23/Nexora-AI-Job-Portal">
 <img src="https://img.shields.io/badge/EXPLORE%20PROJECT-8B5CF6?style=for-the-badge&logo=github&logoColor=white"/>
@@ -100,7 +96,7 @@ A MERN-stack web-based job portal designed to streamline recruitment by connecti
 
 ---
 
-### 🌱 03. Kisanology
+### 🌱 03. Women Empowerment & Harassment                                                                                              **Status:** Completed                                            
 
 A web development project built using HTML, CSS, and JavaScript.
 
@@ -110,11 +106,9 @@ A web development project built using HTML, CSS, and JavaScript.
 
 ---
 
-### 🏆 04. SportSquad – Sports Application
+### 🏆 04. SportSquad – Sports Application                                                                                               **Status:** In Progress                   
 
 An ongoing sports-oriented application focused on practical software development and application functionality.
-
-**Status:** In Progress
 
 <!-- Add verified SportSquad repository URL here -->
 
