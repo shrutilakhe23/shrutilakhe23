@@ -45,17 +45,17 @@ Hi! I'm **Shruti Lakhe**, an aspiring Software Developer interested in Java and 
 # 🪐 TECH STACK
 
 ### 💻 Programming Languages
-  <p>
+  <p
         <img src="https://skillicons.dev/icons?i=java,js,html,css" alt="Java, JavaScript, HTML and CSS"/>
  </p>
 
 ### ⚙️ Frameworks & Development
-  <p>
+  <p
         <img src="https://skillicons.dev/icons?i=react,nodejs,express,spring,tailwind" alt="React, Node.js, Express, Spring and Tailwind"/>
- </p>
+ </p
 
 ### 🗄️ Databases
-  <p>
+  <p
         <img src="https://skillicons.dev/icons?i=mongodb,mysql" alt="MongoDB and MySQL"/>
   </p>
 
