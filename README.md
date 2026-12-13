@@ -45,25 +45,25 @@ Hi! I'm **Shruti Lakhe**, an aspiring Software Developer interested in Java and 
 # 🪐 TECH STACK
 
 ### 💻 Programming Languages
-              <p>
-              <img src="https://skillicons.dev/icons?i=java,js,html,css" alt="Java, JavaScript, HTML and CSS"/>
-              </p>
+  <p>
+        <img src="https://skillicons.dev/icons?i=java,js,html,css" alt="Java, JavaScript, HTML and CSS"/>
+ </p>
 
 ### ⚙️ Frameworks & Development
-              <p>
-              <img src="https://skillicons.dev/icons?i=react,nodejs,express,spring,tailwind" alt="React, Node.js, Express, Spring and Tailwind"/>
-              </p>
+  <p>
+        <img src="https://skillicons.dev/icons?i=react,nodejs,express,spring,tailwind" alt="React, Node.js, Express, Spring and Tailwind"/>
+ </p>
 
 ### 🗄️ Databases
-              <p>
-              <img src="https://skillicons.dev/icons?i=mongodb,mysql" alt="MongoDB and MySQL"/>
-              </p>
+  <p>
+        <img src="https://skillicons.dev/icons?i=mongodb,mysql" alt="MongoDB and MySQL"/>
+  </p>
 
 ### 🛠️ Tools & Platforms
               
-              <p align="center">
-                <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,idea,eclipse&theme=dark" alt="Git, GitHub, VS Code, Postman, IntelliJ IDEA and Eclipse"/>
-              </p>
+   <p align="center">
+        <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,idea,eclipse&theme=dark" alt="Git, GitHub, VS Code, Postman, IntelliJ IDEA and Eclipse"/>
+  </p>
 
 ---
 
@@ -411,8 +411,7 @@ Feel free to reach out!
 
 </div>
 <br/><br/>
-
-          <h3>👩‍💻 Shruti Lakhe</h3>
+                         <h3>👩‍💻 Shruti Lakhe</h3>
           <p>Software Developer | Java | Full-Stack Development</p>
           <p><i>Code. Learn. Build. Repeat.</i></p>
 
