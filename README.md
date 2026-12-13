@@ -1,5 +1,5 @@
 <!-- =========================================================
-     SHRUTI LAKHE 
+                              SHRUTI LAKHE 
      
           Full Stack Developer| Java Developer | Backend Developer |SQL Developer
                          GitHub: shrutilakhe23
@@ -263,19 +263,6 @@ SportSquad is a location-based sports partner finder application being developed
 
 ---
 
-## 🧰 PROJECT TECHNOLOGY OVERVIEW
-
-| Project | Frontend | Backend | Database | Framework | Deployment
-|---|---|---|---|
-| Developer Space | HTML, CSS, JavaScript | Not required | Not required |
-| Nexora | React, Vite, JavaScript | Node.js, Express.js | MongoDB |
-| Women Empowerment | HTML, CSS, JavaScript | Not confirmed | Not required |
-| SportSquad | JSP, HTML, CSS, JavaScript | Java, Spring Boot | MySQL |
-
----
-
-# 📊 DEVELOPER MISSION CONTROL
-
 ## 🐙 GITHUB DASHBOARD
 
 <div align="center">
@@ -363,35 +350,54 @@ SportSquad is a location-based sports partner finder application being developed
 <h2>✨ Have an idea, opportunity, or collaboration in mind? ✨</h2>
 
 <p>
-I'm always interested in connecting with developers,
-exploring opportunities, and building meaningful projects.
+                                   I'm always interested in connecting with developers, 
+                                   exploring opportunities, and building meaningful projects.
 <br/>
 Feel free to reach out!
 </p>
 
 <br/>
 
+
+<div align="center">
+
 <a href="https://github.com/shrutilakhe23">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
 </a>
+
 <a href="https://www.linkedin.com/in/shrutilakhe/">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
 </a>
+
 <a href="https://leetcode.com/u/lakheshruti013/">
-<img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/>
+  <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/>
 </a>
+
+<a href="mailto:lakheshruti576@gmail.com">
+  <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+</a>
+
+<a href="tel:+91 7028093832">
+  <img src="https://img.shields.io/badge/Contact-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="Contact"/>
+</a>
+
+</div>
+
 
 <br/><br/>
 
 <h3>👩‍💻 Shruti Lakhe</h3>
-<p>Software Developer | Java | Full-Stack Development</p>
+<p>Software Developer | Java | Full-Stack Developmen</p>
 <p><i>Code. Learn. Build. Repeat.</i></p>
 
 <br/>
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:6A11CB,100:2575FC&height=3&section=footer&width=1000"/>
 <br/>
+
 <p>© 2026 Shruti Lakhe · Built with passion and code.</p>
 <h3>✨ KEEP EXPLORING. KEEP BUILDING. ✨</h3>
+
+
 
 </div>
 
