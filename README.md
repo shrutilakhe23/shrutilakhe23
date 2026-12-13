@@ -70,7 +70,7 @@ Hi! I'm **Shruti Lakhe**, an aspiring Software Developer interested in Java and 
 
 A selection of projects demonstrating my learning and hands-on development across frontend, full-stack, and Java-based application development.
 
-## 🌌 01. Developer Space – Personal Portfolio
+## 🌌 01. Personal Portfolio
 
 **Status:** Completed · **Category:** Frontend Web Development
 
@@ -263,6 +263,8 @@ SportSquad is a location-based sports partner finder application being developed
 
 ---
 
+# 📊 DEVELOPER MISSION CONTROL
+
 ## 🐙 GITHUB DASHBOARD
 
 <div align="center">
@@ -270,11 +272,15 @@ SportSquad is a location-based sports partner finder application being developed
 ### GitHub Profile Statistics
 
 <a href="https://github.com/shrutilakhe23">
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=shrutilakhe23&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true" alt="GitHub Statistics"/>
+  <img height="180"
+    src="https://github-readme-stats.vercel.app/api?username=shrutilakhe23&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&hide=contribs&cache_seconds=86400"
+    alt="GitHub Profile Statistics"/>
 </a>
 
 <a href="https://github.com/shrutilakhe23">
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shrutilakhe23&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Languages"/>
+  <img height="180"
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=shrutilakhe23&layout=compact&theme=tokyonight&hide_border=true&cache_seconds=86400"
+    alt="Most Used Languages"/>
 </a>
 
 </div>
@@ -282,20 +288,43 @@ SportSquad is a location-based sports partner finder application being developed
 ### 🔥 GitHub Contribution Streak
 
 <div align="center">
-<img width="80%" src="https://streak-stats.demolab.com?user=shrutilakhe23&theme=tokyonight&hide_border=true&background=0D1117&ring=8B5CF6&fire=00E5FF&currStreakLabel=00E5FF" alt="GitHub Streak"/>
+
+<img width="100%"
+src="https://streak-stats.demolab.com?user=shrutilakhe23&theme=tokyonight&hide_border=true&background=0D1117&ring=8B5CF6&fire=00E5FF&currStreakLabel=00E5FF"
+alt="GitHub Contribution Streak"/>
+
 </div>
 
 ### 📈 GitHub Contribution Activity
 
 <div align="center">
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=shrutilakhe23&bg_color=0D1117&color=00E5FF&line=8B5CF6&point=FFFFFF&area=true&hide_border=true" alt="GitHub Activity Graph"/>
+
+<h3>🚀 My Open Source Contribution Journey</h3>
+<p>
+  Every contribution represents learning, building,
+  experimenting, and improving.
+</p>
+
+
+
+<a href="https://github.com/shrutilakhe23">
+  <img
+    src="https://img.shields.io/badge/VIEW%20ALL%20CONTRIBUTIONS-8B5CF6?style=for-the-badge&logo=github&logoColor=white"
+    alt="View GitHub Contributions"
+  />
+</a>
+
 </div>
 
+<br>
 <div align="center">
+
 <a href="https://github.com/shrutilakhe23">
-<img src="https://img.shields.io/badge/EXPLORE%20MY%20GITHUB-181717?style=for-the-badge&logo=github" alt="Explore my GitHub"/>
+<img src="https://img.shields.io/badge/EXPLORE%20MY%20GITHUB-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
+
 </div>
+
 
 ---
 
@@ -332,14 +361,14 @@ SportSquad is a location-based sports partner finder application being developed
 
 # 🌱 CURRENT LEARNING ORBIT
 
-| Area | Learning Focus |
-|---|---|
-| Java Development | Advanced Java, OOP, JDBC |
-| Backend Development | Spring Boot, REST APIs |
-| Web Development | React.js, Node.js |
-| Databases | MySQL, MongoDB |
-| Problem Solving | DSA, LeetCode |
-| Application Security | Authentication, Authorization |
+          | Area | Learning Focus |
+          |---|---|
+          | Java Development | Advanced Java, OOP, JDBC |
+          | Backend Development | Spring Boot, REST APIs |
+          | Web Development | React.js, Node.js |
+          | Databases | MySQL, MongoDB |
+          | Problem Solving | DSA, LeetCode |
+          | Application Security | Authentication |Authorization |
 
 ---
 
@@ -382,12 +411,10 @@ Feel free to reach out!
 </a>
 
 </div>
-
-
 <br/><br/>
 
 <h3>👩‍💻 Shruti Lakhe</h3>
-<p>Software Developer | Java | Full-Stack Developmen</p>
+<p>Software Developer | Java | Full-Stack Development</p>
 <p><i>Code. Learn. Build. Repeat.</i></p>
 
 <br/>
@@ -396,9 +423,4 @@ Feel free to reach out!
 
 <p>© 2026 Shruti Lakhe · Built with passion and code.</p>
 <h3>✨ KEEP EXPLORING. KEEP BUILDING. ✨</h3>
-
-
-
 </div>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:7C3AED,100:050816&height=120&section=footer"/>
