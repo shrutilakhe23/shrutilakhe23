@@ -372,7 +372,7 @@ alt="GitHub Contribution Streak"/>
 
 ---
 
-# 🌐 LET'S CONNECT & BUILD SOMETHING AMAZING
+                # 🌐 LET'S CONNECT & BUILD SOMETHING AMAZING
 
 <div align="center">
 
