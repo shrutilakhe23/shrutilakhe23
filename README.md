@@ -72,9 +72,11 @@ Hi! I'm **Shruti Lakhe**, an aspiring Software Developer passionate about buildi
 
 ---
 
-# 🚀 PROJECT CONSTELLATION                              
+# 🚀 PROJECT CONSTELLATION
 
-### 🌌 01. Developer Space – Personal Portfolio                                                                                         **Status:** Completed
+### 🌌 01. Personal Portfolio                                                                              Completed
+
+<badge-placeholder></badge-placeholder>
 
 A personal developer portfolio designed to showcase my technical skills, projects, professional profile, and software development journey through a modern and interactive interface.
 
@@ -84,7 +86,7 @@ A personal developer portfolio designed to showcase my technical skills, project
 
 ---
 
-### 🚀 02. Nexora – Job Portal                                                                                                          **Status:** Completed
+### 🚀 02. Nexora – Job Portal                                                                             Completed
 
 A MERN-stack web-based job portal designed to streamline recruitment by connecting job seekers and employers through a centralized platform.
 
@@ -96,17 +98,17 @@ A MERN-stack web-based job portal designed to streamline recruitment by connecti
 
 ---
 
-### 🌱 03. Women Empowerment & Harassment                                                                                              **Status:** Completed                                            
+### 🌱 03. Women Empowerment & Harassment                                                                    Completed
 
 A web development project built using HTML, CSS, and JavaScript.
 
 **Technologies:** HTML5 | CSS3 | JavaScript
 
-<!-- Add verified Kisanology repository URL here -->
+<!-- Add verified Women Empowerment project repository URL here -->
 
 ---
 
-### 🏆 04. SportSquad – Sports Application                                                                                               **Status:** In Progress                   
+### 🏆 04. SportSquad – Sports Application                                                                   In Progress
 
 An ongoing sports-oriented application focused on practical software development and application functionality.
 
@@ -201,33 +203,51 @@ An ongoing sports-oriented application focused on practical software development
 
 ---
 
-# 🌐 CONNECT WITH ME
+# 🌐 LET'S CONNECT & BUILD SOMETHING AMAZING
 
 <div align="center">
 
+<h2>✨ Have an idea, opportunity, or collaboration in mind? ✨</h2>
+
+<p>
+I'm always interested in connecting with developers,
+exploring opportunities, and building meaningful projects.
+<br/>
+Feel free to reach out!
+</p>
+
+<br/>
+
 <a href="https://github.com/shrutilakhe23">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github"/>
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 <a href="https://www.linkedin.com/in/shrutilakhe/">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin"/>
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
 <a href="https://leetcode.com/u/lakheshruti013/">
 <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
 </a>
 
+<br/><br/>
+
+<h3>👩‍💻 Shruti Lakhe</h3>
+
+<p>Software Developer | Java | Full-Stack Development</p>
+
+<p><i>Code. Learn. Build. Repeat.</i></p>
+
+<br/>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:6A11CB,100:2575FC&height=3&section=footer&width=1000"/>
+
+<br/>
+
+<p>© 2026 Shruti Lakhe · Built with passion and code.</p>
+
+<h3>✨ KEEP EXPLORING. KEEP BUILDING. ✨</h3>
+
 </div>
 
----
-
-<div align="center">
-
-### ✨ KEEP EXPLORING. KEEP BUILDING. ✨
-
-**Thanks for visiting my Developer Universe!**
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:7C3AED,100:050816&height=140&section=footer"/>
-
-</div>
-
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:7C3AED,100:050816&height=120&section=footer"/>
