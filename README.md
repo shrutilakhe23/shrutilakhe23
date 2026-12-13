@@ -59,9 +59,11 @@ Hi! I'm **Shruti Lakhe**, an aspiring Software Developer interested in Java and 
 <img src="https://skillicons.dev/icons?i=mongodb,mysql" alt="MongoDB and MySQL"/>
 </p>
 
+
 ### 🛠️ Tools & Platforms
-<p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,postman, intellij idea, eclipse" alt="Git, GitHub, VS Code, Intellij Idea, Eclipse and Postman"/>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,idea,eclipse&theme=dark" alt="Git, GitHub, VS Code, Postman, IntelliJ IDEA and Eclipse"/>
 </p>
 
 ---
