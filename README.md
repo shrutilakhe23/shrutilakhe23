@@ -45,26 +45,25 @@ Hi! I'm **Shruti Lakhe**, an aspiring Software Developer interested in Java and 
 # 🪐 TECH STACK
 
 ### 💻 Programming Languages
-<p>
-<img src="https://skillicons.dev/icons?i=java,js,html,css" alt="Java, JavaScript, HTML and CSS"/>
-</p>
+              <p>
+              <img src="https://skillicons.dev/icons?i=java,js,html,css" alt="Java, JavaScript, HTML and CSS"/>
+              </p>
 
 ### ⚙️ Frameworks & Development
-<p>
-<img src="https://skillicons.dev/icons?i=react,nodejs,express,spring,tailwind" alt="React, Node.js, Express, Spring and Tailwind"/>
-</p>
+              <p>
+              <img src="https://skillicons.dev/icons?i=react,nodejs,express,spring,tailwind" alt="React, Node.js, Express, Spring and Tailwind"/>
+              </p>
 
 ### 🗄️ Databases
-<p>
-<img src="https://skillicons.dev/icons?i=mongodb,mysql" alt="MongoDB and MySQL"/>
-</p>
-
+              <p>
+              <img src="https://skillicons.dev/icons?i=mongodb,mysql" alt="MongoDB and MySQL"/>
+              </p>
 
 ### 🛠️ Tools & Platforms
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,idea,eclipse&theme=dark" alt="Git, GitHub, VS Code, Postman, IntelliJ IDEA and Eclipse"/>
-</p>
+              
+              <p align="center">
+                <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,idea,eclipse&theme=dark" alt="Git, GitHub, VS Code, Postman, IntelliJ IDEA and Eclipse"/>
+              </p>
 
 ---
 
@@ -86,7 +85,7 @@ A personal portfolio website created to present my professional profile, technic
 - Contact section with GitHub, LinkedIn, and coding-profile links.
 - Interactive UI elements and visual styling.
 
-### Technology Stack
+### Tech Stack used : 
 - **HTML5:** Semantic page structure and content.
 - **CSS3:** Layout, styling, responsive design, and visual effects.
 - **JavaScript:** DOM manipulation and interactive behaviour.
@@ -117,7 +116,7 @@ Nexora is a full-stack job portal designed to connect job seekers and employers 
 - Role-based access management.
 - AI-assisted career support capabilities, where implemented.
 
-### Technology Stack
+### Tech Stack used :
 
 **Frontend**
 - **React.js:** Component-based user interface.
@@ -172,7 +171,7 @@ A web development project focused on presenting information and awareness relate
 - Interactive elements using JavaScript.
 - Awareness-focused content presentation.
 
-### Technology Stack
+### Tech Stack Used :
 - **HTML5:** Website structure and semantic content.
 - **CSS3:** Styling, layouts, and responsive presentation.
 - **JavaScript:** Client-side interactions and DOM manipulation.
@@ -208,7 +207,7 @@ SportSquad is a location-based sports partner finder application being developed
 - Venue booking and time-slot management.
 - Notifications, booking confirmations, and reviews.
 
-### Technology Stack
+### Tech Stack Used :
 
 **Backend**
 - **Java 21:** Core application programming language.
@@ -308,7 +307,6 @@ alt="GitHub Contribution Streak"/>
 </p>
 
 
-
 <a href="https://github.com/shrutilakhe23">
   <img
     src="https://img.shields.io/badge/VIEW%20ALL%20CONTRIBUTIONS-8B5CF6?style=for-the-badge&logo=github&logoColor=white"
@@ -326,7 +324,6 @@ alt="GitHub Contribution Streak"/>
 </a>
 
 </div>
-
 
 ---
 
@@ -378,7 +375,7 @@ alt="GitHub Contribution Streak"/>
 
 <div align="center">
 
-<h2>✨ Have an idea, opportunity, or collaboration in mind? ✨</h2>
+      <h2>✨ Have an idea, opportunity, or collaboration in mind? ✨</h2>
 
 <p>
                                    I'm always interested in connecting with developers, 
@@ -415,9 +412,9 @@ Feel free to reach out!
 </div>
 <br/><br/>
 
-<h3>👩‍💻 Shruti Lakhe</h3>
-<p>Software Developer | Java | Full-Stack Development</p>
-<p><i>Code. Learn. Build. Repeat.</i></p>
+          <h3>👩‍💻 Shruti Lakhe</h3>
+          <p>Software Developer | Java | Full-Stack Development</p>
+          <p><i>Code. Learn. Build. Repeat.</i></p>
 
 <br/>
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:6A11CB,100:2575FC&height=3&section=footer&width=1000"/>
