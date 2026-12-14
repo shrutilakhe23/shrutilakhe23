@@ -1,8 +1,3 @@
-    Full Stack Developer| Java Developer | Backend Developer |SQL Developer
-                         GitHub: shrutilakhe23
-                         LeetCode: lakheshruti013
-========================================================== -->
-
 <div align="center">
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:050816,30:312E81,65:7C3AED,100:06B6D4&height=240&section=header&text=SHRUTI%20LAKHE&fontSize=55&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35&desc=SOFTWARE%20DEVELOPER%20%7C%20JAVA%20%7C%20FULL%20STACK&descSize=17&descAlignY=58"/>
