@@ -1,7 +1,4 @@
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/2f94fcd0-8cf2-48a7-a099-f41028d53489" /><!-- =========================================================
-                              SHRUTI LAKHE 
-     
-          Full Stack Developer| Java Developer | Backend Developer |SQL Developer
+    Full Stack Developer| Java Developer | Backend Developer |SQL Developer
                          GitHub: shrutilakhe23
                          LeetCode: lakheshruti013
 ========================================================== -->
