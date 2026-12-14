@@ -1,4 +1,4 @@
-<!-- =========================================================
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/2f94fcd0-8cf2-48a7-a099-f41028d53489" /><!-- =========================================================
                               SHRUTI LAKHE 
      
           Full Stack Developer| Java Developer | Backend Developer |SQL Developer
@@ -93,7 +93,7 @@ A personal portfolio website created to present my professional profile, technic
 - Browser Developer Tools
 - Git and GitHub
 
-**Repository:** Add the verified portfolio repository URL when available.
+<a href= "https://github.com/shrutilakhe23/ShrutiPortfolio">
 
 ---
 
