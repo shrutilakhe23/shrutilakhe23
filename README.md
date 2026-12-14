@@ -86,6 +86,7 @@ A personal portfolio website created to present my professional profile, technic
 - Git and GitHub
 
 <a href= "https://github.com/shrutilakhe23/ShrutiPortfolio">
+<img src="https://img.shields.io/badge/VIEW%20PROJECT%20ON%20GITHUB-8B5CF6?style=for-the-badge&logo=github&logoColor=white" alt="View Portfolio on GitHub"/>
 
 ---
 
