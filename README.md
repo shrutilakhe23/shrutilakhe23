@@ -148,7 +148,7 @@ Nexora is a full-stack job portal designed to connect job seekers and employers 
 
 ## 🌱 03. Women Empowerment & Harassment Awareness Website
 
-**Status:** Completed · **Category:** Frontend Web Development
+**Status:** In progress · **Category:** Frontend Web Development
 
 ### Overview
 A web development project focused on presenting information and awareness related to women's empowerment and harassment through an accessible website. The project demonstrates frontend development through structured content, styling, and interactive page elements.
@@ -174,8 +174,6 @@ A web development project focused on presenting information and awareness relate
 - Visual Studio Code
 - Browser Developer Tools
 - Git and GitHub
-
-**Repository:** Add the verified project repository URL when available.
 
 ---
 
