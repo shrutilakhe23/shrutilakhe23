@@ -186,9 +186,9 @@ A responsive portfolio website showcasing my professional profile, technical ski
 
 <div align="center">
 
-<a href="https://leetcode.com/u/lakheshruti013/">
+<a href="https://leetcode.com/u/lakheshruti576/">
 
-<img width="75%" src="https://leetcard.jacoblin.cool/lakheshruti013?theme=dark&font=Fira_Code&ext=activity" alt="LeetCode statistics"/>
+<img width="75%" src="https://leetcard.jacoblin.cool/lakheshruti576?theme=dark&font=Fira_Code&ext=activity" alt="LeetCode statistics"/>
 
 </a>
 
