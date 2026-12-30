@@ -2,22 +2,23 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0B0F14&height=125&section=header&text=SHRUTI%20LAKHE&fontSize=48&fontColor=FFFFFF&fontAlignY=52" width="100%" alt="Shruti Lakhe - Software Developer"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0B0F14&height=130&section=header&text=SHRUTI%20LAKHE&fontSize=48&fontColor=FFFFFF&fontAlignY=52" alt="Shruti Lakhe"/>
 
 </div>
 
-<img align="right" alt="Developer coding animation" width="300" src="https://user-images.githubusercontent.com/55389276/140866485-8fb1c876-9a8f-4d6a-98dc-08c4981eaf70.gif"/>
+<img align="right" alt="Coding animation" width="300" src="https://user-images.githubusercontent.com/55389276/140866485-8fb1c876-9a8f-4d6a-98dc-08c4981eaf70.gif"/>
 
-### Hi there 👋 I'm Shruti Lakhe
+### Hello World! 👋 I'm Shruti Lakhe
 
-**Aspiring Software Development Engineer | Java Backend | Full-Stack Development**
+**Aspiring Software Development Engineer | Java Backend | Full-Stack Developer**
 
-I build practical applications and strengthen my software engineering fundamentals through hands-on development and problem solving.
+I enjoy designing, developing and debugging applications while continuously improving my software engineering skills.
 
-- 🔭 Building applications with **Java, Spring Boot, React and the MERN stack**.
-- 🌱 Focused on **backend engineering, REST APIs, databases and DSA**.
-- 💡 Interested in writing maintainable code and understanding systems end to end.
-- 🤝 Open to collaboration, learning and entry-level software engineering opportunities.
+- 💻 Focused on Java, Spring Boot and backend development.
+- 🌐 Building full-stack applications using React and MERN.
+- 🧠 Practising Data Structures and Algorithms.
+- 🗄️ Exploring database design and application security.
+- 🚀 Interested in building maintainable and scalable software.
 
 <br clear="right"/>
 
@@ -32,14 +33,17 @@ I build practical applications and strengthen my software engineering fundamenta
 
 ---
 
-## 👩‍💻 Professional Summary
+## 👩‍💻 About Me
 
-I'm **Shruti Lakhe**, an aspiring Software Development Engineer focused on Java backend development and full-stack application engineering.
+I'm Shruti Lakhe, an aspiring Software Development Engineer interested in backend engineering, full-stack development and problem solving.
 
-- **Primary focus:** Java, Spring Boot and backend engineering.
-- **Full-stack development:** React.js, Node.js, Express.js and MongoDB.
-- **Engineering foundations:** OOP, DBMS, SQL, DSA and REST APIs.
-- **Problem solving:** Programming challenges and DSA practice.
+I enjoy working across different layers of application development, from backend business logic and database operations to frontend interfaces and API integration.
+
+- **Backend:** Java, Spring Boot, Spring MVC, Hibernate.
+- **Frontend:** React.js, JavaScript, HTML and CSS.
+- **Databases:** MySQL and MongoDB.
+- **Core concepts:** OOP, DSA, DBMS, REST APIs and authentication.
+- **Tools:** Git, GitHub, Postman, VS Code and STS.
 
 ---
 
@@ -48,31 +52,31 @@ I'm **Shruti Lakhe**, an aspiring Software Development Engineer focused on Java 
 ### Programming Languages
 
 <p>
-<img src="https://skillicons.dev/icons?i=java,cpp,js"/>
+<img src="https://skillicons.dev/icons?i=java,cpp,js" alt="Programming languages"/>
 </p>
 
 ### Backend Development
 
 <p>
-<img src="https://skillicons.dev/icons?i=spring,nodejs,express"/>
+<img src="https://skillicons.dev/icons?i=spring,nodejs,express" alt="Backend technologies"/>
 </p>
 
 ### Frontend Development
 
 <p>
-<img src="https://skillicons.dev/icons?i=react,html,css,tailwind"/>
+<img src="https://skillicons.dev/icons?i=react,html,css,tailwind" alt="Frontend technologies"/>
 </p>
 
 ### Databases
 
 <p>
-<img src="https://skillicons.dev/icons?i=mysql,mongodb"/>
+<img src="https://skillicons.dev/icons?i=mysql,mongodb" alt="Database technologies"/>
 </p>
 
-### Tools
+### Developer Tools
 
 <p>
-<img src="https://skillicons.dev/icons?i=git,github,postman,vscode,idea"/>
+<img src="https://skillicons.dev/icons?i=git,github,postman,vscode,idea,eclipse" alt="Developer tools"/>
 </p>
 
 ---
@@ -81,62 +85,73 @@ I'm **Shruti Lakhe**, an aspiring Software Development Engineer focused on Java 
 
 ### 🌸 01. SAKHI – Women's Safety, Rights & Support Platform
 
-**Java 21 | Spring Boot | Spring MVC | Spring Security | JSP | Hibernate | MySQL**
+**Java 21 | Spring Boot | Spring MVC | Spring Security | Hibernate | MySQL | JSP**
 
-A Java web application for structured complaint submission, case handling and status tracking.
+A Java-based web application designed to support women's safety through digital complaint registration, management and tracking.
 
-**Key Engineering Features**
-- Role-based access for Admin, NGO and User areas.
-- Complaint submission and user-specific complaint views.
-- Complaint status history and notification records.
-- Service and repository layers using Spring Data JPA.
-- Form authentication and BCrypt password encoding.
-- Centralized exception handling and validation support.
+**Key Features**
 
-<a href="https://github.com/shrutilakhe23/SAKHI">**View Source Code →**</a>
+- Role-based access for Admin, NGO and User.
+- User registration and login.
+- Complaint registration and management.
+- Complaint status tracking and history.
+- Notification management.
+- Database integration using Spring Data JPA and Hibernate.
+- Authentication using Spring Security and BCrypt.
+- Exception handling and input validation.
+
+**Architecture:** Spring Boot → Spring MVC → Service Layer → Repository Layer → MySQL.
+
+<a href="https://github.com/shrutilakhe23/SAKHI">🔗 View SAKHI Repository</a>
 
 ---
 
 ### 🚀 02. Nexora – AI-Powered Job Portal
 
-**MongoDB | Express.js | React | Node.js | JWT**
+**MongoDB | Express.js | React.js | Node.js | JWT**
 
 A MERN-stack recruitment platform connecting job seekers, employers and administrators.
 
-**Key Engineering Features**
-- Role-based job seeker, employer and admin workflows.
+**Key Features**
+
+- Role-based dashboards and user workflows.
 - Job discovery and application management.
 - Resume parsing and skill extraction.
 - Skill-based job matching and match-score calculation.
-- Career assistant chatbot and job recommendations.
-- JWT authentication, HTTP-only cookies and password hashing.
-- Express middleware, request validation and error handling.
+- Career assistant chatbot.
+- JWT authentication using HTTP-only cookies.
+- Password hashing using bcrypt.
+- Backend validation and centralized error handling.
 
-<a href="https://github.com/shrutilakhe23/Nexora-AI-Job-Portal">**View Source Code →**</a>
+<a href="https://github.com/shrutilakhe23/Nexora-AI-Job-Portal">🔗 View Nexora Repository</a>
 
 ---
 
-### 💻 03. Personal Developer Portfolio
+### 💻 03. ShrutiPortfolio – Personal Developer Portfolio
 
 **React 18 | Vite | JavaScript | Framer Motion | Lucide React**
 
-A responsive portfolio application showcasing my technical profile, education, projects and development journey.
+A responsive portfolio website showcasing my professional profile, technical skills, projects, education and development journey.
 
-**Key Engineering Features**
-- Component-based React application.
-- Responsive sections for skills, projects and education.
+**Key Features**
+
+- Component-based React development.
+- Responsive user interface.
 - Animated interactions using Framer Motion.
-- Icon-based UI using Lucide React.
-- Coding-profile and contact links.
+- Technical skills and project showcase.
+- Education and learning journey.
+- Coding profile and contact links.
 
-<a href="https://github.com/shrutilakhe23/ShrutiPortfolio">**View Source Code →**</a>
+<a href="https://github.com/shrutilakhe23/ShrutiPortfolio">🔗 View Portfolio Repository</a>
 
 ---
 
 ## 🏆 GitHub Trophies
 
 <div align="center">
-<img src="https://github-profile-trophy.vercel.app/?username=shrutilakhe23&theme=onedark&no-frame=true&no-bg=true&margin-w=8&row=1" width="100%" alt="GitHub trophies"/>
+
+<img src="https://github-profile-trophy.vercel.app/?username=shrutilakhe23&theme=darkhub&no-frame=true&no-bg=true&margin-w=8&row=1" width="100%" alt="GitHub trophies"/>
+
 </div>
 
 ---
@@ -145,17 +160,23 @@ A responsive portfolio application showcasing my technical profile, education, p
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=shrutilakhe23&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub statistics"/>
+<a href="https://github.com/shrutilakhe23">
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=shrutilakhe23&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" alt="GitHub statistics"/>
+</a>
 
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shrutilakhe23&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages"/>
+<a href="https://github.com/shrutilakhe23">
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shrutilakhe23&layout=compact&theme=github_dark&hide_border=true" alt="Most used languages"/>
+</a>
 
-<br/>
+</div>
 
-<img width="90%" src="https://streak-stats.demolab.com?user=shrutilakhe23&theme=tokyonight&hide_border=true&background=0D1117" alt="GitHub contribution streak"/>
+---
 
-<br/>
+## 🔥 Contribution Streak
 
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=shrutilakhe23&bg_color=0D1117&color=67E8F9&line=8B5CF6&point=FFFFFF&area=true&hide_border=true" alt="GitHub activity graph"/>
+<div align="center">
+
+<img width="75%" src="https://streak-stats.demolab.com?user=shrutilakhe23&theme=github-dark-blue&hide_border=true" alt="GitHub contribution streak"/>
 
 </div>
 
@@ -166,7 +187,9 @@ A responsive portfolio application showcasing my technical profile, education, p
 <div align="center">
 
 <a href="https://leetcode.com/u/lakheshruti013/">
+
 <img width="75%" src="https://leetcard.jacoblin.cool/lakheshruti013?theme=dark&font=Fira_Code&ext=activity" alt="LeetCode statistics"/>
+
 </a>
 
 <br/>
@@ -179,7 +202,7 @@ A responsive portfolio application showcasing my technical profile, education, p
 
 ## 🎓 Education
 
-- **PG-DAC** – CDAC Kharghar | Expected February 2027.
+- **PG-DAC** – CDAC Kharghar | Expected completion: February 2027.
 - **B.E. Electronics & Telecommunication Engineering** – Prof. Ram Meghe Institute of Technology & Research.
 - **Diploma in Computer Engineering** – Dr. Panjabrao Deshmukh Polytechnic, Amravati.
 
@@ -192,11 +215,11 @@ A responsive portfolio application showcasing my technical profile, education, p
 - REST API development and backend architecture.
 - React.js and MERN stack development.
 - Data Structures and Algorithms.
-- Database design and SQL.
+- Database management and SQL.
 
 ---
 
-## 🤝 Connect With Me
+## 🤝 Let's Connect
 
 <div align="center">
 
@@ -207,8 +230,6 @@ A responsive portfolio application showcasing my technical profile, education, p
 
 <br/><br/>
 
-**Open to learning, collaboration and software engineering opportunities.**
-
-**© 2026 Shruti Lakhe | Design. Develop. Debug. Improve.**
+**Building today. Improving every day. Engineering tomorrow.**
 
 </div>
