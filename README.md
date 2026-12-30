@@ -1,66 +1,91 @@
-<!-- SHRUTI LAKHE | SDE PROFILE -->
+# 👩‍💻 Shruti Lakhe | Software Development Engineer
+
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:111827,100:111827&height=245&section=header&text=SHRUTI%20LAKHE&fontSize=58&fontColor=FFFFFF&animation=fadeIn&fontAlignY=36&desc=SOFTWARE%20DEVELOPMENT%20ENGINEER%20%7C%20JAVA%20%7C%20FULL%20STACK&descSize=15&descAlignY=59"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0B0F14&height=125&section=header&text=SHRUTI%20LAKHE&fontSize=48&fontColor=FFFFFF&fontAlignY=52" width="100%" alt="Shruti Lakhe - Software Developer"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1100&color=67E8F9&center=true&vCenter=true&width=780&lines=Java+%7C+Spring+Boot+%7C+Backend+Engineering;Full-Stack+Web+Application+Development;REST+APIs+%7C+Databases+%7C+Authentication;Data+Structures+%26+Problem+Solving;Design.+Develop.+Debug.+Improve." alt="Software engineering focus"/>
+</div>
 
-<br/>
+<img align="right" alt="Developer coding animation" width="300" src="https://user-images.githubusercontent.com/55389276/140866485-8fb1c876-9a8f-4d6a-98dc-08c4981eaf70.gif"/>
 
-<a href="https://github.com/shrutilakhe23"><img src="https://img.shields.io/badge/GitHub-0B1220?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
-<a href="https://www.linkedin.com/in/shrutilakhe/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="https://leetcode.com/u/lakheshruti013/"><img src="https://img.shields.io/badge/LeetCode-F59E0B?style=for-the-badge&logo=leetcode&logoColor=111827" alt="LeetCode"/></a>
-<a href="mailto:lakheshruti576@gmail.com"><img src="https://img.shields.io/badge/Email-DC2626?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+### Hi there 👋 I'm Shruti Lakhe
 
-<br/><br/>
-**I build software, solve problems, and turn concepts into working applications.**
+**Aspiring Software Development Engineer | Java Backend | Full-Stack Development**
+
+I build practical applications and strengthen my software engineering fundamentals through hands-on development and problem solving.
+
+- 🔭 Building applications with **Java, Spring Boot, React and the MERN stack**.
+- 🌱 Focused on **backend engineering, REST APIs, databases and DSA**.
+- 💡 Interested in writing maintainable code and understanding systems end to end.
+- 🤝 Open to collaboration, learning and entry-level software engineering opportunities.
+
+<br clear="right"/>
+
+<div align="center">
+
+<a href="https://github.com/shrutilakhe23"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
+<a href="https://www.linkedin.com/in/shrutilakhe/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+<a href="https://leetcode.com/u/lakheshruti013/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/></a>
+<a href="mailto:lakheshruti576@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+
 </div>
 
 ---
 
 ## 👩‍💻 Professional Summary
 
-I'm **Shruti Lakhe**, an aspiring **Software Development Engineer** focused on Java backend development and full-stack application engineering.
+I'm **Shruti Lakhe**, an aspiring Software Development Engineer focused on Java backend development and full-stack application engineering.
 
-I enjoy understanding how applications work end to end — from designing backend logic and database interactions to building user-facing interfaces. My project work spans Java/Spring, the MERN stack, relational and NoSQL databases, and responsive frontend development.
-
-- **Primary focus:** Java, Spring Boot, backend engineering and RESTful application development.
-- **Full-stack experience:** React.js, Node.js, Express.js and MongoDB.
-- **Engineering foundations:** OOP, DBMS, SQL, data structures, API integration and application security fundamentals.
+- **Primary focus:** Java, Spring Boot and backend engineering.
+- **Full-stack development:** React.js, Node.js, Express.js and MongoDB.
+- **Engineering foundations:** OOP, DBMS, SQL, DSA and REST APIs.
 - **Problem solving:** Programming challenges and DSA practice.
 
 ---
 
-## 🧠 Engineering Skills
+## 🛠️ Technical Skills
 
-| Domain | Technologies & Concepts |
-|:--|:--|
-| **Languages** | Java, JavaScript, C++ |
-| **Backend Engineering** | Spring Boot, Spring MVC, Spring Security, Hibernate, Spring Data JPA, Node.js, Express.js |
-| **Frontend Engineering** | React.js, Vite, HTML5, CSS3, Tailwind CSS |
-| **Databases** | MySQL, MongoDB, SQL, Mongoose |
-| **API & Security** | REST APIs, JWT, HTTP-only cookies, BCrypt, input validation |
-| **Core CS** | OOP, DSA, DBMS, Operating Systems, Linux fundamentals |
-| **Tools** | Git, GitHub, Postman, VS Code, Spring Tool Suite, IntelliJ IDEA, Eclipse |
+### Programming Languages
 
-<p align="center">
-<img src="https://skillicons.dev/icons?i=java,cpp,js,spring,hibernate,react,nodejs,express,html,css,tailwind,mysql,mongodb,git,github,postman,vscode,idea&theme=dark" alt="Technology stack icons"/>
+<p>
+<img src="https://skillicons.dev/icons?i=java,cpp,js"/>
+</p>
+
+### Backend Development
+
+<p>
+<img src="https://skillicons.dev/icons?i=spring,nodejs,express"/>
+</p>
+
+### Frontend Development
+
+<p>
+<img src="https://skillicons.dev/icons?i=react,html,css,tailwind"/>
+</p>
+
+### Databases
+
+<p>
+<img src="https://skillicons.dev/icons?i=mysql,mongodb"/>
+</p>
+
+### Tools
+
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,postman,vscode,idea"/>
 </p>
 
 ---
 
-## 🚀 Selected Engineering Projects
+## 🚀 Featured Projects
 
-<table>
-<tr>
-<td width="50%" valign="top">
+### 🌸 01. SAKHI – Women's Safety, Rights & Support Platform
 
-### 🌸 SAKHI
-**Women's Safety, Rights & Support Platform**
+**Java 21 | Spring Boot | Spring MVC | Spring Security | JSP | Hibernate | MySQL**
 
 A Java web application for structured complaint submission, case handling and status tracking.
 
-**Engineering highlights**
+**Key Engineering Features**
 - Role-based access for Admin, NGO and User areas.
 - Complaint submission and user-specific complaint views.
 - Complaint status history and notification records.
@@ -68,156 +93,122 @@ A Java web application for structured complaint submission, case handling and st
 - Form authentication and BCrypt password encoding.
 - Centralized exception handling and validation support.
 
-**Stack**
+<a href="https://github.com/shrutilakhe23/SAKHI">**View Source Code →**</a>
 
-`Java 21` `Spring Boot 3` `Spring MVC` `Spring Security` `JSP` `Hibernate` `JPA` `MySQL` `Maven`
+---
 
-<a href="https://github.com/shrutilakhe23/SAKHI"><strong>↗ Explore Repository</strong></a>
+### 🚀 02. Nexora – AI-Powered Job Portal
 
-</td>
-<td width="50%" valign="top">
-
-### 🚀 Nexora
-**AI-Powered Job Portal**
+**MongoDB | Express.js | React | Node.js | JWT**
 
 A MERN-stack recruitment platform connecting job seekers, employers and administrators.
 
-**Engineering highlights**
+**Key Engineering Features**
 - Role-based job seeker, employer and admin workflows.
-- Job discovery, applications and application management.
+- Job discovery and application management.
 - Resume parsing and skill extraction.
 - Skill-based job matching and match-score calculation.
 - Career assistant chatbot and job recommendations.
-- Express middleware, request validation and error handling.
 - JWT authentication, HTTP-only cookies and password hashing.
+- Express middleware, request validation and error handling.
 
-**Stack**
+<a href="https://github.com/shrutilakhe23/Nexora-AI-Job-Portal">**View Source Code →**</a>
 
-`MongoDB` `Express.js` `React` `Node.js` `JWT` `Mongoose` `Tailwind CSS`
+---
 
-<a href="https://github.com/shrutilakhe23/Nexora-AI-Job-Portal"><strong>↗ Explore Repository</strong></a>
+### 💻 03. Personal Developer Portfolio
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+**React 18 | Vite | JavaScript | Framer Motion | Lucide React**
 
-### 💻 Personal Developer Portfolio
-**Interactive Portfolio Website**
+A responsive portfolio application showcasing my technical profile, education, projects and development journey.
 
-A responsive portfolio application presenting my technical profile, education, projects and development journey.
-
-**Engineering highlights**
+**Key Engineering Features**
 - Component-based React application.
 - Responsive sections for skills, projects and education.
 - Animated interactions using Framer Motion.
 - Icon-based UI using Lucide React.
-- Dedicated coding-profile and contact links.
+- Coding-profile and contact links.
 
-**Stack**
-
-`React 18` `Vite 6` `JavaScript` `CSS` `Framer Motion` `Lucide React`
-
-<a href="https://github.com/shrutilakhe23/ShrutiPortfolio"><strong>↗ Explore Repository</strong></a>
-
-</td>
-<td width="50%" valign="top">
-
-### 🎯 Current Engineering Focus
-
-- Strengthening Java, OOP and backend design fundamentals.
-- Building maintainable Spring Boot applications.
-- Practising DSA and writing clear, efficient solutions.
-- Improving SQL, data modelling and database operations.
-- Learning application security and reliable API design.
-- Exploring full-stack architecture and integration patterns.
-
-</td>
-</tr>
-</table>
+<a href="https://github.com/shrutilakhe23/ShrutiPortfolio">**View Source Code →**</a>
 
 ---
 
-## 🏗️ Engineering Concepts
+## 🏆 GitHub Trophies
 
 <div align="center">
-<img src="https://img.shields.io/badge/Object--Oriented%20Programming-4F46E5?style=flat-square"/>
-<img src="https://img.shields.io/badge/RESTful%20API%20Design-0891B2?style=flat-square"/>
-<img src="https://img.shields.io/badge/CRUD%20Operations-7C3AED?style=flat-square"/>
-<img src="https://img.shields.io/badge/Authentication%20%26%20Authorization-0F766E?style=flat-square"/>
-<img src="https://img.shields.io/badge/Relational%20Data%20Modelling-2563EB?style=flat-square"/>
-<img src="https://img.shields.io/badge/Exception%20Handling-9333EA?style=flat-square"/>
-<img src="https://img.shields.io/badge/API%20Testing-16A34A?style=flat-square"/>
+<img src="https://github-profile-trophy.vercel.app/?username=shrutilakhe23&theme=onedark&no-frame=true&no-bg=true&margin-w=8&row=1" width="100%" alt="GitHub trophies"/>
 </div>
 
 ---
 
-## 📈 GitHub Activity
+## 📊 GitHub Statistics
 
 <div align="center">
-<a href="https://github.com/shrutilakhe23">
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=shrutilakhe23&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub profile statistics"/>
-</a>
-<a href="https://github.com/shrutilakhe23">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=shrutilakhe23&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub statistics"/>
+
 <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shrutilakhe23&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages"/>
-</a>
-<br/><br/>
-<img width="90%" src="https://streak-stats.demolab.com?user=shrutilakhe23&theme=tokyonight&hide_border=true&background=0D1117&ring=8B5CF6&fire=00E5FF&currStreakLabel=67E8F9" alt="GitHub contribution streak"/>
-<br/><br/>
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=shrutilakhe23&bg_color=0D1117&color=67E8F9&line=8B5CF6&point=FFFFFF&area=true&hide_border=true" alt="GitHub contribution graph"/>
+
+<br/>
+
+<img width="90%" src="https://streak-stats.demolab.com?user=shrutilakhe23&theme=tokyonight&hide_border=true&background=0D1117" alt="GitHub contribution streak"/>
+
+<br/>
+
+<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=shrutilakhe23&bg_color=0D1117&color=67E8F9&line=8B5CF6&point=FFFFFF&area=true&hide_border=true" alt="GitHub activity graph"/>
+
 </div>
 
 ---
 
-## 🧩 Problem Solving
+## 🧩 LeetCode – Problem Solving
 
 <div align="center">
-<a href="https://leetcode.com/u/lakheshruti576/">
-<img width="72%" src="https://leetcard.jacoblin.cool/lakheshruti576?theme=dark&font=Fira_Code&ext=activity" alt="LeetCode profile statistics"/>
-</a>
-<br/>
+
 <a href="https://leetcode.com/u/lakheshruti013/">
-<img src="https://img.shields.io/badge/VIEW%20LEETCODE%20PROFILE-F59E0B?style=for-the-badge&logo=leetcode&logoColor=111827" alt="Visit LeetCode"/>
+<img width="75%" src="https://leetcard.jacoblin.cool/lakheshruti013?theme=dark&font=Fira_Code&ext=activity" alt="LeetCode statistics"/>
 </a>
+
+<br/>
+
+<a href="https://leetcode.com/u/lakheshruti013/">Visit My LeetCode Profile →</a>
+
 </div>
 
 ---
 
 ## 🎓 Education
 
-- **PG-DAC** — CDAC Kharghar · Expected completion: February 2027.
-- **B.E. — Electronics & Telecommunication Engineering** — Prof. Ram Meghe Institute of Technology & Research.
-- **Diploma — Computer Engineering** — Dr. Panjabrao Deshmukh Polytechnic, Amravati.
-
-My engineering education and software development training have helped me build a foundation in programming, logical reasoning, databases, computer systems and application development.
+- **PG-DAC** – CDAC Kharghar | Expected February 2027.
+- **B.E. Electronics & Telecommunication Engineering** – Prof. Ram Meghe Institute of Technology & Research.
+- **Diploma in Computer Engineering** – Dr. Panjabrao Deshmukh Polytechnic, Amravati.
 
 ---
 
-## 🌱 Continuous Learning
+## 🌱 Currently Learning
 
-| Focus Area | Current Learning Direction |
-|:--|:--|
-| Java Engineering | Core Java, OOP, collections and advanced Java |
-| Backend Development | Spring Boot, Spring MVC, Spring Security and REST APIs |
-| Full-Stack Development | React.js, Node.js and Express.js |
-| Data Management | SQL, MySQL, MongoDB and Hibernate |
-| Computer Science | DSA, DBMS, Operating Systems and Linux |
-| Software Engineering | Debugging, validation, clean code and API testing |
+- Advanced Java and Object-Oriented Programming.
+- Spring Boot and Spring Security.
+- REST API development and backend architecture.
+- React.js and MERN stack development.
+- Data Structures and Algorithms.
+- Database design and SQL.
 
 ---
 
-## 🤝 Connect
+## 🤝 Connect With Me
 
 <div align="center">
-<a href="https://github.com/shrutilakhe23"><img src="https://img.shields.io/badge/GitHub-111827?style=for-the-badge&logo=github&logoColor=white"/></a>
+
+<a href="https://github.com/shrutilakhe23"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
 <a href="https://www.linkedin.com/in/shrutilakhe/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-<a href="https://leetcode.com/u/lakheshruti013/"><img src="https://img.shields.io/badge/LeetCode-F59E0B?style=for-the-badge&logo=leetcode&logoColor=111827"/></a>
-<a href="mailto:lakheshruti576@gmail.com"><img src="https://img.shields.io/badge/Email-DC2626?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+<a href="https://leetcode.com/u/lakheshruti013/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/></a>
+<a href="mailto:lakheshruti576@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 
 <br/><br/>
-**Open to learning, collaboration and entry-level software engineering opportunities.**
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:111827,100:111827&height=115&section=footer"/>
+**Open to learning, collaboration and software engineering opportunities.**
 
-**© 2026 Shruti Lakhe · Design. Develop. Debug. Improve.**
+**© 2026 Shruti Lakhe | Design. Develop. Debug. Improve.**
+
 </div>
