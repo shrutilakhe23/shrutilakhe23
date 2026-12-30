@@ -177,78 +177,170 @@ A web development project focused on presenting information and awareness relate
 
 ---
 
-## 🏆 04. SportSquad – Location-Based Sports Partner Finder
+## 🏆 04. SAKHI()
 
-**Status:** In Progress · **Category:** Java Full-Stack Development
+# 🌸 SAKHI – Women Empowerment, Safety & Support Platform
 
-### Overview
-SportSquad is a location-based sports partner finder application being developed to help people connect with others who share similar sporting interests. The planned matching experience considers preferred sports, geographical location, skill level, and availability.
+<p align="center">
+  <strong>A Digital Platform for Women's Safety, Support and Empowerment</strong>
+</p>
 
-### Planned Application Features
-- User registration, login, and profile management.
-- Sports profiles with preferences and skill levels.
-- Player discovery using sports and location filters.
-- Compatibility scoring based on shared interests, distance, skill level, and availability.
-- Match request management.
-- Group sports session organization.
-- Sports venue and turf discovery.
-- Venue booking and time-slot management.
-- Notifications, booking confirmations, and reviews.
+<p align="center">
+  A full-stack web application built to provide a digital platform for complaint registration, complaint management and status tracking.
+</p>
 
-### Tech Stack Used :
+---
 
-**Backend**
-- **Java 21:** Core application programming language.
-- **Spring Boot:** Backend application framework.
-- **Spring Core:** Inversion of Control (IoC) and Dependency Injection.
-- **Spring MVC:** Web request handling and MVC architecture.
-- **Spring Data JPA:** Database access and persistence.
-- **Hibernate ORM:** Object-relational mapping.
-- **Spring Security:** Authentication and authorization.
-- **BCrypt:** Password hashing.
-- **REST APIs:** Structured communication between application components.
+## 📌 About the Project
 
-**Frontend**
-- **JSP:** Server-side page rendering.
-- **JSTL:** JSP tag library.
-- **HTML5 & CSS3:** Page structure and styling.
-- **JavaScript:** Client-side interactions.
-- **Bootstrap 5:** Responsive UI components.
-- **AJAX / Fetch API:** Asynchronous requests.
+**SAKHI** is a full-stack web application designed to support women's safety and empowerment through a structured digital complaint management system.
 
-**Database**
-- **MySQL:** Relational database for application records.
+The platform provides user authentication, role-based authorization, complaint registration and complaint status tracking. It integrates a **React.js frontend** with a **Java Spring Boot backend** and a **MySQL database** to deliver a structured and maintainable application.
 
-**Planned Data Model Areas**
-- Users and authentication.
-- Sports profiles and sports preferences.
-- Match requests and request statuses.
-- Group sports sessions.
-- Sports venues and bookings.
-- Payment records.
-- Notifications and reviews.
+## ✨ Key Features
 
-**External Integrations — planned or subject to implementation**
-- **OpenStreetMap:** Map data.
-- **Leaflet.js:** Interactive maps.
-- **Nominatim:** Geocoding and location search.
-- **Overpass API:** Nearby map features.
-- **OpenWeatherMap API:** Weather information.
-- **Brevo Email API:** Email notifications.
-- **Razorpay:** Payment gateway.
+| Feature | Description |
+|---|---|
+| 🔐 User Authentication | Secure user registration and login using JWT. |
+| 👥 Role-Based Authorization | Controls application access according to user roles. |
+| 📝 Complaint Registration | Allows users to register complaints digitally. |
+| 📋 Complaint Management | Supports CRUD operations for complaint records. |
+| 📊 Status Tracking | Allows complaint progress to be tracked. |
+| 🔗 REST API Integration | Connects the React frontend with the Spring Boot backend. |
+| ⚠️ Exception Handling | Handles application errors and invalid requests. |
+| ✅ Input Validation | Validates incoming data for improved reliability. |
 
-### Development Tools
-- Spring Tool Suite (STS)
-- Java 21 JDK
-- Maven
-- MySQL Server and MySQL Workbench
-- Postman
-- Apache Tomcat
-- Git and GitHub
+## 🛠️ Technology Stack
 
-**Architecture:** Layered Spring application — Controller, Service, Repository, and Entity — with MySQL persistence.
+### Backend
+<p>
+  <img src="https://img.shields.io/badge/Java-21-orange?style=for-the-badge&logo=openjdk" />
+  <img src="https://img.shields.io/badge/Spring_Boot-Framework-6DB33F?style=for-the-badge&logo=springboot" />
+  <img src="https://img.shields.io/badge/Spring_MVC-Backend-6DB33F?style=for-the-badge&logo=spring" />
+  <img src="https://img.shields.io/badge/Hibernate-ORM-59666C?style=for-the-badge&logo=hibernate" />
+</p>
 
-**Repository:** Add the verified SportSquad repository URL when available.
+### Frontend
+<p>
+  <img src="https://img.shields.io/badge/React.js-Frontend-61DAFB?style=for-the-badge&logo=react" />
+  <img src="https://img.shields.io/badge/Vite-Build_Tool-646CFF?style=for-the-badge&logo=vite" />
+</p>
+
+### Database & Authentication
+<p>
+  <img src="https://img.shields.io/badge/MySQL-Database-4479A1?style=for-the-badge&logo=mysql" />
+  <img src="https://img.shields.io/badge/JWT-Authentication-000000?style=for-the-badge&logo=jsonwebtokens" />
+</p>
+
+### Development & Testing Tools
+<p>
+  <img src="https://img.shields.io/badge/Git-Version_Control-F05032?style=for-the-badge&logo=git" />
+  <img src="https://img.shields.io/badge/GitHub-Code_Repository-181717?style=for-the-badge&logo=github" />
+  <img src="https://img.shields.io/badge/Postman-API_Testing-FF6C37?style=for-the-badge&logo=postman" />
+  <img src="https://img.shields.io/badge/VS_Code-Editor-007ACC?style=for-the-badge&logo=visualstudiocode" />
+</p>
+
+## 🏗️ Application Architecture
+
+SAKHI follows a **client-server architecture** in which the frontend communicates with the backend through RESTful APIs.
+
+```text
+              👤 USER
+                 |
+                 ▼
+        ┌─────────────────┐
+        │   React.js      │
+        │   Frontend      │
+        │   (Vite)        │
+        └─────────────────┘
+                 |
+           HTTP Requests
+           REST API Calls
+                 |
+                 ▼
+        ┌─────────────────┐
+        │  Spring Boot    │
+        │  Backend        │
+        ├─────────────────┤
+        │  Spring MVC     │
+        │  Business Logic │
+        │  JWT Security   │
+        │  Validation     │
+        └─────────────────┘
+                 |
+                 ▼
+        ┌─────────────────┐
+        │ Spring Data JPA │
+        │   Hibernate     │
+        └─────────────────┘
+                 |
+                 ▼
+        ┌─────────────────┐
+        │     MySQL       │
+        │    Database     │
+        └─────────────────┘
+```
+
+### 🔄 Application Workflow
+
+1. The user interacts with the React.js frontend.
+2. The frontend sends HTTP requests to the Spring Boot REST APIs.
+3. The backend processes requests and applies business logic.
+4. JWT authentication and role-based authorization control access.
+5. Spring Data JPA and Hibernate handle database operations.
+6. MySQL stores and retrieves application data.
+7. The backend sends the response back to the frontend.
+
+## 🎯 Project Objectives
+
+- Develop a digital platform supporting women's safety and empowerment.
+- Provide a structured complaint registration and management process.
+- Implement JWT-based authentication and role-based authorization.
+- Integrate frontend and backend using RESTful APIs.
+- Build a maintainable full-stack application using modern technologies.
+
+## 📚 Learning Outcomes
+
+Working on SAKHI helped me gain practical experience in:
+
+- Java backend development using Spring Boot.
+- Designing and consuming RESTful APIs.
+- Implementing JWT authentication and authorization.
+- Database integration using Spring Data JPA and Hibernate.
+- Developing frontend components using React.js.
+- Performing CRUD operations.
+- Implementing input validation and exception handling.
+- API testing and debugging using Postman.
+- Managing source code using Git and GitHub.
+
+## 🚀 Future Enhancements
+
+- Improve the user interface and overall user experience.
+- Extend complaint management and tracking capabilities.
+- Add further features to improve platform accessibility and usability.
+
+## 👩‍💻 Project Information
+
+| Details | Information |
+|---|---|
+| Project Name | SAKHI |
+| Project Type | Full-Stack Web Application |
+| Project Category | Women Empowerment & Safety |
+| Backend | Java, Spring Boot |
+| Frontend | React.js, Vite |
+| Database | MySQL |
+| Authentication | JWT |
+| Project Status | Academic Project |
+
+---
+
+<p align="center">
+  <strong>🌸 SAKHI – Empowering Women Through Technology 🌸</strong>
+</p>
+
+<p align="center">
+  Built with ❤️ using Java, Spring Boot, React.js and MySQL.
+</p>
 
 ---
 
@@ -322,12 +414,12 @@ alt="GitHub Contribution Streak"/>
 ### My Problem-Solving Journey
 
 <a href="https://leetcode.com/u/lakheshruti013/">
-<img width="85%" src="https://leetcard.jacoblin.cool/lakheshruti013?theme=dark&font=Fira_Code&ext=activity&cache=0" alt="LeetCode Statistics and Activity"/>
+<img width="75%" src="https://leetcard.jacoblin.cool/lakheshruti576?theme=dark&font=Fira_Code&ext=activity&cache=0" alt="LeetCode Statistics and Activity"/>
 </a>
 
 <br/>
 
-<a href="https://leetcode.com/u/lakheshruti013/">
+<a href="https://leetcode.com/u/lakheshruti576/">
 <img src="https://img.shields.io/badge/VISIT%20MY%20LEETCODE%20PROFILE-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="Visit my LeetCode profile"/>
 </a>
 
@@ -396,7 +488,7 @@ Feel free to reach out!
 
 </div>
 <br/><br/>
-                         <h3>👩‍💻 Shruti Lakhe</h3>
+                       <h3>👩‍💻 Shruti Lakhe</h3>
           <p>Software Developer | Java | Full-Stack Development</p>
           <p><i>Code. Learn. Build. Repeat.</i></p>
 
