@@ -413,8 +413,8 @@ alt="GitHub Contribution Streak"/>
 
 ### My Problem-Solving Journey
 
-<a href="https://leetcode.com/u/lakheshruti013/">
-<img width="75%" src="https://leetcard.jacoblin.cool/lakheshruti576?theme=dark&font=Fira_Code&ext=activity&cache=0" alt="LeetCode Statistics and Activity"/>
+<a href="https://leetcode.com/u/lakheshruti576/">
+<img width="65%" src="https://leetcard.jacoblin.cool/lakheshruti576?theme=dark&font=Fira_Code&ext=activity&cache=0" alt="LeetCode Statistics and Activity"/>
 </a>
 
 <br/>
