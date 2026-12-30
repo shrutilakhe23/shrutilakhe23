@@ -172,8 +172,8 @@ A responsive portfolio application presenting my technical profile, education, p
 ## 🧩 Problem Solving
 
 <div align="center">
-<a href="https://leetcode.com/u/lakheshruti013/">
-<img width="72%" src="https://leetcard.jacoblin.cool/lakheshruti013?theme=dark&font=Fira_Code&ext=activity" alt="LeetCode profile statistics"/>
+<a href="https://leetcode.com/u/lakheshruti576/">
+<img width="72%" src="https://leetcard.jacoblin.cool/lakheshruti576?theme=dark&font=Fira_Code&ext=activity" alt="LeetCode profile statistics"/>
 </a>
 <br/>
 <a href="https://leetcode.com/u/lakheshruti013/">
